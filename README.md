@@ -101,12 +101,25 @@ Newest first. Projects without a repository link are in private repositories.
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <img src="./assets/awards/hack-the-beat-1st-place.jpg" alt="Our team of four holding the 1st place board at Hack the Beat" width="100%" /><br />
-      <b>🥇 1st Place</b><br />
-      <b>2026 I/O Extended: Hack the Beat</b><br />
-      <sub>Aug 29, 2026 · Party Passport · Team of four, built in about three hours</sub><br />
-      <sub><a href="https://github.com/Chuseok22">Jihoon Baek</a> · <a href="https://github.com/Cassiiopeia">Saechan Seo</a> · <a href="https://github.com/EM-H20">Euimin Hong</a> · <a href="https://github.com/yeramyyi">Yeram Lee</a></sub>
+      <b>🏆 Grand Prize</b><br />
+      <b>2026 Academic Festival, Department of Computer Science and Engineering, Sejong University</b><br />
+      <sub>Nov 30, 2026 · <a href="https://github.com/Twin-Fang/passQL">passQL</a> · Team lead of Twin Fang (3 members)</sub>
     </td>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/awards/mudam-encouragement-prize.jpg" alt="MU:DAM Encouragement Prize certificate and award board with a bouquet" width="100%" /><br />
+      <b>🏅 Encouragement Prize</b><br />
+      <b>4th Culture, Sports and Tourism AI &amp; Data Utilization Contest</b><br />
+      <sub>Nov 17, 2026 · Cultural Data Best Practice category · MU:DAM · Hosted by the Korea Culture Information Service Agency</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/awards/kfpd-hackathon-award.jpg" alt="Award certificate from the Korea Foundation for Persons with Disabilities for ELUM" width="100%" /><br />
+      <b>🏅 Award Winner (입상)</b><br />
+      <b>2026 Hackathon for Persons with Disabilities, "Disability Plus Technology"</b><br />
+      <sub>Nov 10, 2026 · <a href="https://github.com/Twin-Fang/elum">ELUM</a> · Hosted by the Korea Foundation for Persons with Disabilities</sub><br />
+      <sub><a href="https://github.com/Chuseok22">Jihoon Baek</a> · <a href="https://github.com/Cassiiopeia">Saechan Seo</a> · <a href="https://github.com/yeramyyi">Yeram Lee</a></sub>
+    </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <img src="./assets/awards/makeathon-grand-prize.jpg" alt="Grand Prize board from the makeathon, with the team name Chuseok-i" width="100%" /><br />
       <b>🏆 Grand Prize</b><br />
@@ -114,13 +127,21 @@ Newest first. Projects without a repository link are in private repositories.
       <sub>Nov 4, 2026 · WHO I'M · Solo entry (team "추석이")</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="./assets/awards/mudam-encouragement-prize.jpg" alt="MU:DAM award announcement with AI-generated traditional-pattern product designs" width="100%" /><br />
-      <b>🏅 Encouragement Prize</b><br />
-      <b>4th Culture, Sports and Tourism AI &amp; Data Utilization Contest</b><br />
-      <sub>Cultural Data Best Practice category · MU:DAM · Hosted by the Korea Culture Information Service Agency</sub>
+      <img src="./assets/awards/hack-the-beat-1st-place.jpg" alt="Our team of four holding the 1st place board at Hack the Beat" width="100%" /><br />
+      <b>🥇 1st Place</b><br />
+      <b>2026 I/O Extended: Hack the Beat</b><br />
+      <sub>Aug 29, 2026 · Party Passport · Team of four, built in about three hours</sub><br />
+      <sub><a href="https://github.com/Chuseok22">Jihoon Baek</a> · <a href="https://github.com/Cassiiopeia">Saechan Seo</a> · <a href="https://github.com/EM-H20">Euimin Hong</a> · <a href="https://github.com/yeramyyi">Yeram Lee</a></sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
+
+---
+
+## 🌏 Activities
+
+- **2027 CES & San Jose State University Overseas Program**: selected (2 students) · Jan 5–17, 2027 (upcoming) · [Sejong University notice](https://sw.sejong.ac.kr/sw/notice.do?mode=view&articleNo=51257&article.offset=0&articleLimit=10)
 
 ---
 
