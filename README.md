@@ -101,13 +101,13 @@ Newest first. Projects without a repository link are in private repositories.
 
 <table>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="./assets/awards/mudam-encouragement-prize.jpg" alt="MU:DAM Encouragement Prize certificate and award board with a bouquet" width="100%" />
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="./assets/awards/hack-the-beat-1st-place.jpg" alt="Our team of four holding the 1st place board at Hack the Beat" width="100%" />
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="./assets/awards/kfpd-hackathon-award.jpg" alt="Award certificate from the Korea Foundation for Persons with Disabilities for ELUM" width="100%" />
     </td>
   </tr>
@@ -131,10 +131,10 @@ Newest first. Projects without a repository link are in private repositories.
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="./assets/awards/makeathon-grand-prize.jpg" alt="Grand Prize board from the makeathon, with the team name Chuseok-i" width="100%" />
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="middle" width="33%">
       <img src="./assets/awards/photo-coming-soon.jpg" alt="Photo coming soon" width="100%" />
     </td>
     <td width="33%"></td>
