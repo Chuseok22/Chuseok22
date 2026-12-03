@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://chuseok22.com"><img src="https://img.shields.io/badge/Website-chuseok22.com-black?style=flat" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/chuseok22/"><img src="https://img.shields.io/badge/LinkedIn-chuseok22-0A66C2?style=flat" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/chuseok22/"><img src="https://img.shields.io/badge/Instagram-chuseok22-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://discord.com/invite/ncXEycT3Z9"><img src="https://img.shields.io/badge/Discord-Chuseok22%20Lab-5865F2?style=flat&logo=discord&logoColor=white" alt="Chuseok22 Lab on Discord" /></a>
   <a href="mailto:bjh59629@naver.com"><img src="https://img.shields.io/badge/Contact-bjh59629@naver.com-blueviolet" alt="Email" /></a>
 </p>
@@ -101,20 +102,28 @@ Newest first. Projects without a repository link are in private repositories.
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <img src="./assets/awards/mudam-encouragement-prize.jpg" alt="MU:DAM Encouragement Prize certificate and award board with a bouquet" width="100%" /><br />
+      <img src="./assets/awards/mudam-encouragement-prize.jpg" alt="MU:DAM Encouragement Prize certificate and award board with a bouquet" width="100%" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/awards/hack-the-beat-1st-place.jpg" alt="Our team of four holding the 1st place board at Hack the Beat" width="100%" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/awards/kfpd-hackathon-award.jpg" alt="Award certificate from the Korea Foundation for Persons with Disabilities for ELUM" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
       <b>🏅 Encouragement Prize</b><br />
       <b>4th Culture, Sports and Tourism AI &amp; Data Utilization Contest</b><br />
       <sub>Nov 17, 2026 · Cultural Data Best Practice category · MU:DAM · Hosted by the Korea Culture Information Service Agency</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="./assets/awards/hack-the-beat-1st-place.jpg" alt="Our team of four holding the 1st place board at Hack the Beat" width="100%" /><br />
       <b>🥇 1st Place</b><br />
       <b>2026 I/O Extended: Hack the Beat</b><br />
       <sub>Aug 29, 2026 · Party Passport · Team of four, built in about three hours</sub><br />
       <sub><a href="https://github.com/Chuseok22">Jihoon Baek</a> · <a href="https://github.com/Cassiiopeia">Saechan Seo</a> · <a href="https://github.com/EM-H20">Euimin Hong</a> · <a href="https://github.com/yeramyyi">Yeram Lee</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="./assets/awards/kfpd-hackathon-award.jpg" alt="Award certificate from the Korea Foundation for Persons with Disabilities for ELUM" width="100%" /><br />
       <b>🏅 Award Winner (입상)</b><br />
       <b>2026 Hackathon for Persons with Disabilities, "Disability Plus Technology"</b><br />
       <sub>Nov 10, 2026 · <a href="https://github.com/Twin-Fang/elum">ELUM</a> · Hosted by the Korea Foundation for Persons with Disabilities</sub><br />
@@ -123,13 +132,20 @@ Newest first. Projects without a repository link are in private repositories.
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <img src="./assets/awards/makeathon-grand-prize.jpg" alt="Grand Prize board from the makeathon, with the team name Chuseok-i" width="100%" /><br />
+      <img src="./assets/awards/makeathon-grand-prize.jpg" alt="Grand Prize board from the makeathon, with the team name Chuseok-i" width="100%" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/awards/photo-coming-soon.jpg" alt="Photo coming soon" width="100%" />
+    </td>
+    <td width="33%"></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
       <b>🏆 Grand Prize</b><br />
       <b>2026 Makeathon, College of AI Convergence, Sejong University</b><br />
       <sub>Nov 4, 2026 · WHO I'M · Solo entry (team "추석이")</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="./assets/awards/photo-coming-soon.jpg" alt="Photo coming soon" width="100%" /><br />
       <b>🏆 Grand Prize</b><br />
       <b>2026 Academic Festival, Department of Computer Science and Engineering, Sejong University</b><br />
       <sub>Nov 30, 2026 · <a href="https://github.com/Twin-Fang/passQL">passQL</a> · Team lead of Twin Fang (3 members)</sub>
